@@ -1,0 +1,32 @@
+[
+  {
+    "question": "A100 单卡按量付费一小时多少钱？",
+    "expected_doc": "pricing_table.md",
+    "expected_keywords": ["34.2", "gn7e"]
+  },
+  {
+    "question": "训练 70B 大模型应该选什么 GPU？",
+    "expected_doc": "gpu_selection_guide.md",
+    "expected_keywords": ["H100", "NVLink"]
+  },
+  {
+    "question": "nvidia-smi 报错 NVIDIA-SMI has failed 怎么排查？",
+    "expected_doc": "troubleshooting_gpu.md",
+    "expected_keywords": ["lsmod", "驱动"]
+  },
+  {
+    "question": "ecs.g8i.2xlarge 有几核几 G 内存？",
+    "expected_doc": "ecs_product_specs.md",
+    "expected_keywords": ["8", "32GB"]
+  },
+  {
+    "question": "抢占式实例被回收前怎么保住训练进度？",
+    "expected_doc": "troubleshooting_gpu.md",
+    "expected_keywords": ["checkpoint", "回收"]
+  },
+  {
+    "question": "推理 14B 模型用什么卡最划算？",
+    "expected_doc": "gpu_selection_guide.md",
+    "expected_keywords": ["L20"]
+  }
+]

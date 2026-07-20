@@ -1,0 +1,41 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ===== 虚拟环境 =====
+.venv/
+venv/
+env/
+
+# ===== 环境变量（含 API Key，切勿提交）=====
+.env
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ===== 日志 =====
+*.log
+.uvicorn.*.log
+
+# ===== 运行时 =====
+.pytest_cache/
+*.pid
+
+# ===== 评估输出 =====
+data/eval/report.json
+
+# ===== Docker =====
+# （通常不需要，但如果有本地 volume 数据可以忽略）
+# docker_volumes/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
